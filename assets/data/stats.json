@@ -1,5 +1,5 @@
 {
-  "citations": 383,
+  "citations": 251,
   "citationsGoogle": 383,
   "citationsSemantic": 251,
   "hIndex": 5,
@@ -7,6 +7,6 @@
   "papers": 5,
   "githubRepos": 42,
   "githubStars": 526,
-  "primarySource": "Google Scholar",
-  "lastUpdated": "2026-12-16T11:09:19.260114+00:00"
+  "primarySource": "Semantic Scholar (Fallback)",
+  "lastUpdated": "2026-12-17T04:50:01.675528+00:00"
 }
