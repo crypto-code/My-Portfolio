@@ -1,12 +1,12 @@
 {
-  "citations": 251,
-  "citationsGoogle": 384,
+  "citations": 385,
+  "citationsGoogle": 385,
   "citationsSemantic": 251,
   "hIndex": 5,
   "i10Index": 4,
   "papers": 5,
   "githubRepos": 42,
   "githubStars": 526,
-  "primarySource": "Semantic Scholar (Fallback)",
-  "lastUpdated": "2026-12-22T05:43:58.862452+00:00"
+  "primarySource": "Google Scholar",
+  "lastUpdated": "2026-12-23T04:57:16.827455+00:00"
 }
